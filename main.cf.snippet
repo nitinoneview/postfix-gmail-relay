@@ -1,0 +1,10 @@
+# Add these lines to the END of /etc/postfix/main.cf
+# Before adding, run: grep -n "smtp_tls_security_level" /etc/postfix/main.cf
+# If it already exists earlier in the file, comment out that older line first.
+
+relayhost = [smtp.gmail.com]:587
+smtp_sasl_auth_enable = yes
+smtp_sasl_password_maps = hash:/etc/postfix/sasl_passwd
+smtp_sasl_security_options = noanonymous
+smtp_tls_security_level = encrypt
+smtp_tls_CAfile = /etc/pki/tls/certs/ca-bundle.crt

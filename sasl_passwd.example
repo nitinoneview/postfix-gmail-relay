@@ -1,0 +1,8 @@
+# Template for /etc/postfix/sasl_passwd
+# Copy this format, replace with your real Gmail address + App Password
+# DO NOT commit the real file (with actual password) to GitHub.
+#
+# Generate an App Password here: https://myaccount.google.com/apppasswords
+# (Requires 2-Step Verification to be enabled on the Gmail account)
+
+[smtp.gmail.com]:587    youraccount@gmail.com:your16charapppassword

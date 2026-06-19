@@ -1,0 +1,3 @@
+# Never commit the real credentials file
+sasl_passwd
+sasl_passwd.db
